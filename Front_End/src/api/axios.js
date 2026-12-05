@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'https://cabinets-authentication-nikon-responsible.trycloudflare.com',
+  baseURL: 'https://workers-phone-attention-platform.trycloudflare.com  ',
   withCredentials: true,
   headers: {
     'Content-Type': 'application/json',
